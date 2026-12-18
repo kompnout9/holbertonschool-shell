@@ -1,2 +1,2 @@
 #!/bin/bash
-cd ./student_jail
+cd ../student_jail
