@@ -1,2 +1,2 @@
 #!/bin/bash
-cut --fields=6 /ext/passwd | sort
+cut --fields=6 /etc/passwd | sort
